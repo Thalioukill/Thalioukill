@@ -75,6 +75,21 @@ Simulateur de bataille navale en **assembleur MIPS32**, réalisé seule.
 </p>
 <br>
 
+### ☾ Musée incrémental
+🌙 *Hackathon · Nuit de l'Info 2026*
+
+>*2046. Vingt ans d'inventions humaines attendent dans les galeries d'un musée qui n'existe pas encore… à condition de survivre à la nuit pour le construire.*
+
+Site web d'un musée fictif d'inventions, réalisé en une seule nuit par l'équipe *Fatigue Incrémentale* (9 personnes) avec **PHP**, **Laravel** et **Tailwind CSS**. J'ai réalisé le header puis contribué au footer et aux autres pages, en apprenant Tailwind CSS sur le tas. [Visiter le site](https://fatigueincremental.alwaysdata.net/)
+<br>
+<br>
+<p align="center">
+  <a href="https://github.com/Mcolerique/fatigue_inc-mentale">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Mcolerique&repo=fatigue_inc-mentale&theme=midnight-purple" alt="Dépôt Musée incrémental">
+  </a>
+</p>
+<br>
+
 ## ✩ Mes projets en cours
 
 ### ◇ Dealing Politics
@@ -241,6 +256,21 @@ A Battleship simulator written in **MIPS32 assembly**, built on my own.
 <p align="center">
   <a href="https://github.com/Thalioukill/battleship-mips32">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=Thalioukill&repo=battleship-mips32&theme=midnight-purple" alt="Battleship in MIPS32 repository">
+  </a>
+</p>
+<br>
+
+### ☾ Incremental Museum
+🌙 *Hackathon · Nuit de l'Info 2026*
+
+>*2046. Twenty years of human inventions wait in the galleries of a museum that doesn't exist yet… if you survive the night it takes to build it.*
+
+The website of a fictional museum of inventions, built overnight by the *Fatigue Incrémentale* team (nine people) with **PHP**, **Laravel**, and **Tailwind CSS**. I built the header, then contributed to the footer and other pages, learning Tailwind CSS on the fly. [Visit the website](https://fatigueincremental.alwaysdata.net/)
+<br>
+<br>
+<p align="center">
+  <a href="https://github.com/Mcolerique/fatigue_inc-mentale">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Mcolerique&repo=fatigue_inc-mentale&theme=midnight-purple" alt="Incremental Museum repository">
   </a>
 </p>
 <br>
